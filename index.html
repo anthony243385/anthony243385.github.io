@@ -86,7 +86,7 @@ figcaption strong{display:block;font-size:15px;font-weight:720;color:var(--ink);
 .evidence>h4{font-size:19px;margin:0 0 13px}
 .media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .media-grid .media-link img,.media-grid video{width:100%;aspect-ratio:16/10;object-fit:contain;background:#f2f4f4}
-.media-grid video{border-radius:9px;border:1px solid var(--line);box-sizing:border-box}
+.media-grid video{height:auto;border-radius:9px;border:1px solid var(--line);box-sizing:border-box}
 .measurement-grid .media-link img{aspect-ratio:4/3}
 .evidence-note{font-size:13px;color:var(--muted);line-height:1.48;margin:13px 0 0}
 .antenna-top{grid-template-columns:minmax(0,1.17fr) minmax(0,1fr)}
@@ -173,7 +173,7 @@ dialog::backdrop{background:#0c1e2bda}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 </style>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#projects">Skip to projects</a>
 <header class="site-header">
   <div class="wrap">
@@ -187,7 +187,7 @@ dialog::backdrop{background:#0c1e2bda}
     </nav>
   </div>
 </header>
-<main id="top">
+<main>
 <section class="hero" aria-labelledby="name">
   <div class="wrap">
     <div>
